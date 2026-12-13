@@ -24,16 +24,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "WOTtDkMcFOTjg0FLPuwOK",
+              "parent": "DGrHObpKxF-F16rMDZwbF",
               "ctx": null,
-              "_testId": "urn:uuid:cc79724c-9e51-4f9c-b1bf-774f8fd39dbe",
+              "_testId": "urn:uuid:c114d4fb-31d7-45aa-9615-6a518cfe539b",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 226,
+                "_idleStart": 240,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -42,7 +42,7 @@
                 "columnId": "example-sdk",
                 "rowId": "Requirement 1: The credential must have a valid identifier (Valid)"
               },
-              "duration": 196,
+              "duration": 197,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -67,16 +67,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "WOTtDkMcFOTjg0FLPuwOK",
+              "parent": "DGrHObpKxF-F16rMDZwbF",
               "ctx": null,
-              "_testId": "urn:uuid:e8ab5d1a-d69b-4a68-9ab1-c7c18f56010b",
+              "_testId": "urn:uuid:4f84f262-9182-4b19-b9d6-bccd82105e8e",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 421,
+                "_idleStart": 432,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -85,7 +85,7 @@
                 "columnId": "example-sdk",
                 "rowId": "Requirement 1: The credential must have a valid identifier (Invalid)"
               },
-              "duration": 192,
+              "duration": 188,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -110,16 +110,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "WOTtDkMcFOTjg0FLPuwOK",
+              "parent": "DGrHObpKxF-F16rMDZwbF",
               "ctx": null,
-              "_testId": "urn:uuid:8f3bda04-1eb6-4ea9-bf76-cb329c077150",
+              "_testId": "urn:uuid:8547fe5d-d0ef-4881-a273-c6185be6cd67",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 615,
+                "_idleStart": 622,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -128,7 +128,7 @@
                 "columnId": "example-sdk",
                 "rowId": "Requirement 2: The credential must have the correct type (Valid)"
               },
-              "duration": 193,
+              "duration": 189,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -153,16 +153,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "WOTtDkMcFOTjg0FLPuwOK",
+              "parent": "DGrHObpKxF-F16rMDZwbF",
               "ctx": null,
-              "_testId": "urn:uuid:d9de7e8e-5f1d-44ae-a1ef-bc8b97ac478f",
+              "_testId": "urn:uuid:090ee9fa-6e62-41b4-ad55-d98bd94e368d",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 806,
+                "_idleStart": 820,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -171,7 +171,7 @@
                 "columnId": "example-sdk",
                 "rowId": "Requirement 2: The credential must have the correct type (Invalid)"
               },
-              "duration": 191,
+              "duration": 198,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -196,16 +196,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "WOTtDkMcFOTjg0FLPuwOK",
+              "parent": "DGrHObpKxF-F16rMDZwbF",
               "ctx": null,
-              "_testId": "urn:uuid:2785e8a2-a3fb-425e-b741-d858691b5f12",
+              "_testId": "urn:uuid:b7ad6847-8f25-4b84-a4da-8e05653f3b91",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 997,
+                "_idleStart": 1010,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -214,7 +214,7 @@
                 "columnId": "example-sdk",
                 "rowId": "Requirement 3: The credential must have a valid issuance date (Valid)"
               },
-              "duration": 191,
+              "duration": 190,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -239,16 +239,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "WOTtDkMcFOTjg0FLPuwOK",
+              "parent": "DGrHObpKxF-F16rMDZwbF",
               "ctx": null,
-              "_testId": "urn:uuid:09d69cc6-ac22-43b3-b685-f46ca4dee101",
+              "_testId": "urn:uuid:81a7380f-600a-49b9-8181-6a61ace13896",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1189,
+                "_idleStart": 1199,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -257,7 +257,7 @@
                 "columnId": "example-sdk",
                 "rowId": "Requirement 3: The credential must have a valid issuance date (Invalid)"
               },
-              "duration": 192,
+              "duration": 188,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -283,9 +283,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "vaOuHOoHlQ5IaVWWZDMHh",
+          "parent": "upAQEmjaYZkiixXe2ZfDc",
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "_testId": "urn:uuid:b9102e9a-2329-4ac2-93bc-6ee71e8bf31b"
+          "_testId": "urn:uuid:211664d0-979b-4e66-ae80-4b8c7fdb8c73"
         },
         {
           "title": "example-server",
@@ -305,16 +305,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "-I33Dxzg2sLYzJv7hWAdf",
+              "parent": "hqisEhp-IsA1B2nudUsxu",
               "ctx": null,
-              "_testId": "urn:uuid:5c4d382f-4b6a-4063-bfec-75eb384e6062",
+              "_testId": "urn:uuid:1468b2ec-415d-4807-b5c3-bd124efa359a",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1382,
+                "_idleStart": 1390,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -323,7 +323,7 @@
                 "columnId": "example-server",
                 "rowId": "Requirement 1: The credential must have a valid identifier (Valid)"
               },
-              "duration": 191,
+              "duration": 190,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -348,16 +348,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "-I33Dxzg2sLYzJv7hWAdf",
+              "parent": "hqisEhp-IsA1B2nudUsxu",
               "ctx": null,
-              "_testId": "urn:uuid:7737d0d9-eb3b-4520-92f8-aecc1f7ed688",
+              "_testId": "urn:uuid:ba50c3a3-4f01-4fef-8990-e13648fa211b",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1575,
+                "_idleStart": 1581,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -366,7 +366,7 @@
                 "columnId": "example-server",
                 "rowId": "Requirement 1: The credential must have a valid identifier (Invalid)"
               },
-              "duration": 192,
+              "duration": 190,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -391,16 +391,16 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "-I33Dxzg2sLYzJv7hWAdf",
+              "parent": "hqisEhp-IsA1B2nudUsxu",
               "ctx": null,
-              "_testId": "urn:uuid:4ee4d3ea-fafc-4bc5-aa09-6d2e58aac599",
+              "_testId": "urn:uuid:74237b53-87f2-476a-8dab-55d2e45a94f5",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1726,
+                "_idleStart": 1732,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -421,16 +421,16 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "-I33Dxzg2sLYzJv7hWAdf",
+              "parent": "hqisEhp-IsA1B2nudUsxu",
               "ctx": null,
-              "_testId": "urn:uuid:08cb5289-4467-4f8b-b8a5-cc3de007b309",
+              "_testId": "urn:uuid:1d17eb76-46f9-4776-a8cd-b74ac801a39a",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1727,
+                "_idleStart": 1732,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -451,16 +451,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "-I33Dxzg2sLYzJv7hWAdf",
+              "parent": "hqisEhp-IsA1B2nudUsxu",
               "ctx": null,
-              "_testId": "urn:uuid:2977bd1e-9ed8-4270-b8cb-2d3bc706bcbc",
+              "_testId": "urn:uuid:f7e2a89a-3ee2-4e88-8f89-3864f9181df9",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1767,
+                "_idleStart": 1777,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -469,7 +469,7 @@
                 "columnId": "example-server",
                 "rowId": "Requirement 3: The credential must have a valid issuance date (Valid)"
               },
-              "duration": 191,
+              "duration": 196,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -494,16 +494,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-              "parent": "-I33Dxzg2sLYzJv7hWAdf",
+              "parent": "hqisEhp-IsA1B2nudUsxu",
               "ctx": null,
-              "_testId": "urn:uuid:843e604e-9d14-4df3-8154-0b7aa167b45e",
+              "_testId": "urn:uuid:37bc3a5a-fffd-4825-aabd-e1cbbeda1a93",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1958,
+                "_idleStart": 1967,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -512,7 +512,7 @@
                 "columnId": "example-server",
                 "rowId": "Requirement 3: The credential must have a valid issuance date (Invalid)"
               },
-              "duration": 190,
+              "duration": 188,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -538,9 +538,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "vaOuHOoHlQ5IaVWWZDMHh",
+          "parent": "upAQEmjaYZkiixXe2ZfDc",
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "_testId": "urn:uuid:86612507-4edd-40f4-b875-c87ce2c7bb56"
+          "_testId": "urn:uuid:e68452c6-0fe3-48cf-8643-c4eb4e189338"
         }
       ],
       "tests": [
@@ -557,16 +557,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "WOTtDkMcFOTjg0FLPuwOK",
+          "parent": "DGrHObpKxF-F16rMDZwbF",
           "ctx": null,
-          "_testId": "urn:uuid:cc79724c-9e51-4f9c-b1bf-774f8fd39dbe",
+          "_testId": "urn:uuid:c114d4fb-31d7-45aa-9615-6a518cfe539b",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 226,
+            "_idleStart": 240,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -575,7 +575,7 @@
             "columnId": "example-sdk",
             "rowId": "Requirement 1: The credential must have a valid identifier (Valid)"
           },
-          "duration": 196,
+          "duration": 197,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -600,16 +600,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "WOTtDkMcFOTjg0FLPuwOK",
+          "parent": "DGrHObpKxF-F16rMDZwbF",
           "ctx": null,
-          "_testId": "urn:uuid:e8ab5d1a-d69b-4a68-9ab1-c7c18f56010b",
+          "_testId": "urn:uuid:4f84f262-9182-4b19-b9d6-bccd82105e8e",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 421,
+            "_idleStart": 432,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -618,7 +618,7 @@
             "columnId": "example-sdk",
             "rowId": "Requirement 1: The credential must have a valid identifier (Invalid)"
           },
-          "duration": 192,
+          "duration": 188,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -643,16 +643,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "WOTtDkMcFOTjg0FLPuwOK",
+          "parent": "DGrHObpKxF-F16rMDZwbF",
           "ctx": null,
-          "_testId": "urn:uuid:8f3bda04-1eb6-4ea9-bf76-cb329c077150",
+          "_testId": "urn:uuid:8547fe5d-d0ef-4881-a273-c6185be6cd67",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 615,
+            "_idleStart": 622,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -661,7 +661,7 @@
             "columnId": "example-sdk",
             "rowId": "Requirement 2: The credential must have the correct type (Valid)"
           },
-          "duration": 193,
+          "duration": 189,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -686,16 +686,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "WOTtDkMcFOTjg0FLPuwOK",
+          "parent": "DGrHObpKxF-F16rMDZwbF",
           "ctx": null,
-          "_testId": "urn:uuid:d9de7e8e-5f1d-44ae-a1ef-bc8b97ac478f",
+          "_testId": "urn:uuid:090ee9fa-6e62-41b4-ad55-d98bd94e368d",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 806,
+            "_idleStart": 820,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -704,7 +704,7 @@
             "columnId": "example-sdk",
             "rowId": "Requirement 2: The credential must have the correct type (Invalid)"
           },
-          "duration": 191,
+          "duration": 198,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -729,16 +729,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "WOTtDkMcFOTjg0FLPuwOK",
+          "parent": "DGrHObpKxF-F16rMDZwbF",
           "ctx": null,
-          "_testId": "urn:uuid:2785e8a2-a3fb-425e-b741-d858691b5f12",
+          "_testId": "urn:uuid:b7ad6847-8f25-4b84-a4da-8e05653f3b91",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 997,
+            "_idleStart": 1010,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -747,7 +747,7 @@
             "columnId": "example-sdk",
             "rowId": "Requirement 3: The credential must have a valid issuance date (Valid)"
           },
-          "duration": 191,
+          "duration": 190,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -772,16 +772,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "WOTtDkMcFOTjg0FLPuwOK",
+          "parent": "DGrHObpKxF-F16rMDZwbF",
           "ctx": null,
-          "_testId": "urn:uuid:09d69cc6-ac22-43b3-b685-f46ca4dee101",
+          "_testId": "urn:uuid:81a7380f-600a-49b9-8181-6a61ace13896",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1189,
+            "_idleStart": 1199,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -790,7 +790,7 @@
             "columnId": "example-sdk",
             "rowId": "Requirement 3: The credential must have a valid issuance date (Invalid)"
           },
-          "duration": 192,
+          "duration": 188,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -815,16 +815,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "-I33Dxzg2sLYzJv7hWAdf",
+          "parent": "hqisEhp-IsA1B2nudUsxu",
           "ctx": null,
-          "_testId": "urn:uuid:5c4d382f-4b6a-4063-bfec-75eb384e6062",
+          "_testId": "urn:uuid:1468b2ec-415d-4807-b5c3-bd124efa359a",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1382,
+            "_idleStart": 1390,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -833,7 +833,7 @@
             "columnId": "example-server",
             "rowId": "Requirement 1: The credential must have a valid identifier (Valid)"
           },
-          "duration": 191,
+          "duration": 190,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -858,16 +858,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "-I33Dxzg2sLYzJv7hWAdf",
+          "parent": "hqisEhp-IsA1B2nudUsxu",
           "ctx": null,
-          "_testId": "urn:uuid:7737d0d9-eb3b-4520-92f8-aecc1f7ed688",
+          "_testId": "urn:uuid:ba50c3a3-4f01-4fef-8990-e13648fa211b",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1575,
+            "_idleStart": 1581,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -876,7 +876,7 @@
             "columnId": "example-server",
             "rowId": "Requirement 1: The credential must have a valid identifier (Invalid)"
           },
-          "duration": 192,
+          "duration": 190,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -901,16 +901,16 @@
           "_currentRetry": 0,
           "pending": true,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "-I33Dxzg2sLYzJv7hWAdf",
+          "parent": "hqisEhp-IsA1B2nudUsxu",
           "ctx": null,
-          "_testId": "urn:uuid:4ee4d3ea-fafc-4bc5-aa09-6d2e58aac599",
+          "_testId": "urn:uuid:74237b53-87f2-476a-8dab-55d2e45a94f5",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1726,
+            "_idleStart": 1732,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -931,16 +931,16 @@
           "_currentRetry": 0,
           "pending": true,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "-I33Dxzg2sLYzJv7hWAdf",
+          "parent": "hqisEhp-IsA1B2nudUsxu",
           "ctx": null,
-          "_testId": "urn:uuid:08cb5289-4467-4f8b-b8a5-cc3de007b309",
+          "_testId": "urn:uuid:1d17eb76-46f9-4776-a8cd-b74ac801a39a",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1727,
+            "_idleStart": 1732,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -961,16 +961,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "-I33Dxzg2sLYzJv7hWAdf",
+          "parent": "hqisEhp-IsA1B2nudUsxu",
           "ctx": null,
-          "_testId": "urn:uuid:2977bd1e-9ed8-4270-b8cb-2d3bc706bcbc",
+          "_testId": "urn:uuid:f7e2a89a-3ee2-4e88-8f89-3864f9181df9",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1767,
+            "_idleStart": 1777,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -979,7 +979,7 @@
             "columnId": "example-server",
             "rowId": "Requirement 3: The credential must have a valid issuance date (Valid)"
           },
-          "duration": 191,
+          "duration": 196,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1004,16 +1004,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
-          "parent": "-I33Dxzg2sLYzJv7hWAdf",
+          "parent": "hqisEhp-IsA1B2nudUsxu",
           "ctx": null,
-          "_testId": "urn:uuid:843e604e-9d14-4df3-8154-0b7aa167b45e",
+          "_testId": "urn:uuid:37bc3a5a-fffd-4825-aabd-e1cbbeda1a93",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1958,
+            "_idleStart": 1967,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1022,7 +1022,7 @@
             "columnId": "example-server",
             "rowId": "Requirement 3: The credential must have a valid issuance date (Invalid)"
           },
-          "duration": 190,
+          "duration": 188,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1048,7 +1048,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "qT4t620uOu8RyiWEgizRt",
+      "parent": "R8vrTaRGtsPrPTCJD3_jF",
       "file": "/home/runner/work/vc-test-suite-template/vc-test-suite-template/tests/test-runner.js",
       "matrix": true,
       "report": true,
@@ -1058,7 +1058,7 @@
       ],
       "rowLabel": "Test Name",
       "columnLabel": "Implementation",
-      "_testId": "urn:uuid:02d1a686-c3c4-40eb-9712-d9e77897fc4a"
+      "_testId": "urn:uuid:8c8fbc9a-7f55-403a-bba2-ce9aeca33035"
     }
   ],
   "tests": [],
@@ -1082,5 +1082,5 @@
     ]
   },
   "_eventsCount": 1,
-  "_testId": "urn:uuid:f2f19f78-195d-4563-9b5f-c46fe43e9bb8"
+  "_testId": "urn:uuid:74405281-ec26-4afa-83c5-8040e3677c77"
 }
